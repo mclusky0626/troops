@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Troops_MainTabLabel>troops</Troops_MainTabLabel>
+  <Troops_MainTabDescription>Assign colonists to troops and draft or undraft whole troops at once.</Troops_MainTabDescription>
+  <Troops_WindowTitle>Troops</Troops_WindowTitle>
+  <Troops_RenameLabel>Name</Troops_RenameLabel>
+  <Troops_DraftTroop>Draft troop</Troops_DraftTroop>
+  <Troops_UndraftTroop>Undraft troop</Troops_UndraftTroop>
+  <Troops_SelectTroop>Select troop</Troops_SelectTroop>
+  <Troops_ClearTroop>Clear troop</Troops_ClearTroop>
+  <Troops_AssignSelected>Assign selected</Troops_AssignSelected>
+  <Troops_RemoveSelected>Remove selected</Troops_RemoveSelected>
+  <Troops_Members>Members</Troops_Members>
+  <Troops_AllColonists>All colonists</Troops_AllColonists>
+  <Troops_Assign>Assign</Troops_Assign>
+  <Troops_Remove>Remove</Troops_Remove>
+  <Troops_Select>Select</Troops_Select>
+  <Troops_CurrentTroop>Troop</Troops_CurrentTroop>
+  <Troops_Unassigned>Unassigned</Troops_Unassigned>
+  <Troops_Drafted>Drafted</Troops_Drafted>
+  <Troops_Undrafted>Undrafted</Troops_Undrafted>
+  <Troops_NotAvailable>Unavailable</Troops_NotAvailable>
+  <Troops_NoMembers>No members yet.</Troops_NoMembers>
+  <Troops_NoColonists>No colonists found.</Troops_NoColonists>
+  <Troops_Summary>{COUNT} pawn(s), {DRAFTED}/{DRAFTABLE} drafted</Troops_Summary>
+  <Troops_DraftedMessage>Drafted {TROOP}: {COUNT} pawn(s).</Troops_DraftedMessage>
+  <Troops_UndraftedMessage>Undrafted {TROOP}: {COUNT} pawn(s).</Troops_UndraftedMessage>
+  <Troops_ClearedMessage>Cleared {TROOP}.</Troops_ClearedMessage>
+  <Troops_AssignedSelectedMessage>Assigned {COUNT} selected pawn(s) to {TROOP}.</Troops_AssignedSelectedMessage>
+  <Troops_RemovedSelectedMessage>Removed {COUNT} selected pawn(s) from {TROOP}.</Troops_RemovedSelectedMessage>
+  <Troops_DefaultName>Troop {INDEX}</Troops_DefaultName>
+</LanguageData>
